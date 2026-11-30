@@ -1,0 +1,44 @@
+{
+  "last_attempt_errors": [],
+  "last_attempt_utc": "2026-11-30T22:34:36+00:00",
+  "last_full_success_utc": "2026-11-30T22:34:36+00:00",
+  "series": {
+    "bond": {
+      "count": 5473,
+      "last_successful_refresh_utc": "2026-11-30T22:34:36+00:00",
+      "latest_observation_date": "2026-11-27",
+      "source_url": "https://www.bankofcanada.ca/rates/interest-rates/canadian-bonds/"
+    },
+    "fx": {
+      "count": 2472,
+      "last_successful_refresh_utc": "2026-11-30T22:34:36+00:00",
+      "latest_observation_date": "2026-11-30",
+      "source_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
+    },
+    "gdp": {
+      "count": 26,
+      "last_successful_refresh_utc": "2026-11-30T22:34:36+00:00",
+      "latest_observation_date": "2025-01-01",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CA"
+    },
+    "inflation": {
+      "count": 26,
+      "last_successful_refresh_utc": "2026-11-30T22:34:36+00:00",
+      "latest_observation_date": "2025-01-01",
+      "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CA"
+    },
+    "policy": {
+      "count": 4580,
+      "last_successful_refresh_utc": "2026-11-30T22:34:36+00:00",
+      "latest_observation_date": "2026-11-27",
+      "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+    },
+    "unemployment": {
+      "count": 26,
+      "last_successful_refresh_utc": "2026-11-30T22:34:36+00:00",
+      "latest_observation_date": "2025-01-01",
+      "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CA"
+    }
+  },
+  "success_count_last_attempt": 6
+}
