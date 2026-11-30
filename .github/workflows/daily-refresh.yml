@@ -1,0 +1,33 @@
+name: Refresh Canada economic data
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '19 13 * * *'  # 13:19 UTC every day; GitHub may start scheduled jobs late.
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Download official source data and retain last good snapshots
+        id: fetch
+        continue-on-error: true
+        run: python app.py --refresh | tee refresh-log.txt
+      - name: Commit refreshed data and log
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ refresh-log.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Automated Canada data refresh"
+            git push
+          fi
+      - name: Warn if any source failed
+        if: steps.fetch.outcome == 'failure'
+        run: echo 'Some fetches failed. See the refresh log; last good snapshots were retained.'
