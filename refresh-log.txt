@@ -1,48 +1,44 @@
 {
-  "last_attempt_errors": [
-    "gdp: ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)",
-    "inflation: ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)",
-    "unemployment: ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)"
-  ],
-  "last_attempt_utc": "2026-12-03T15:54:06+00:00",
-  "last_full_success_utc": "2026-12-02T11:49:16+00:00",
+  "last_attempt_errors": [],
+  "last_attempt_utc": "2026-12-04T21:29:30+00:00",
+  "last_full_success_utc": "2026-12-04T21:29:30+00:00",
   "series": {
     "bond": {
-      "last_successful_refresh_utc": "2026-12-03T15:54:06+00:00",
-      "latest_observation_date": "2026-12-02",
-      "count": 5476,
+      "last_successful_refresh_utc": "2026-12-04T21:29:30+00:00",
+      "latest_observation_date": "2026-12-03",
+      "count": 5477,
       "source_url": "https://www.bankofcanada.ca/rates/interest-rates/canadian-bonds/"
     },
     "fx": {
-      "last_successful_refresh_utc": "2026-12-03T15:54:06+00:00",
-      "latest_observation_date": "2026-12-02",
-      "count": 2474,
+      "last_successful_refresh_utc": "2026-12-04T21:29:30+00:00",
+      "latest_observation_date": "2026-12-04",
+      "count": 2476,
       "source_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
     },
     "gdp": {
-      "count": 26,
-      "last_successful_refresh_utc": "2026-12-02T11:49:16+00:00",
+      "last_successful_refresh_utc": "2026-12-04T21:29:30+00:00",
       "latest_observation_date": "2025-01-01",
+      "count": 26,
       "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CA"
     },
     "inflation": {
-      "count": 26,
-      "last_successful_refresh_utc": "2026-12-02T11:49:16+00:00",
+      "last_successful_refresh_utc": "2026-12-04T21:29:30+00:00",
       "latest_observation_date": "2025-01-01",
+      "count": 26,
       "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CA"
     },
     "policy": {
-      "last_successful_refresh_utc": "2026-12-03T15:54:06+00:00",
-      "latest_observation_date": "2026-12-02",
-      "count": 4583,
+      "last_successful_refresh_utc": "2026-12-04T21:29:30+00:00",
+      "latest_observation_date": "2026-12-03",
+      "count": 4584,
       "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
     },
     "unemployment": {
-      "count": 26,
-      "last_successful_refresh_utc": "2026-12-02T11:49:16+00:00",
+      "last_successful_refresh_utc": "2026-12-04T21:29:30+00:00",
       "latest_observation_date": "2025-01-01",
+      "count": 26,
       "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CA"
     }
   },
-  "success_count_last_attempt": 3
+  "success_count_last_attempt": 6
 }
