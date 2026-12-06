@@ -1,44 +1,44 @@
 {
   "last_attempt_errors": [
-    "unemployment: ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)"
+    "inflation: ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)"
   ],
-  "last_attempt_utc": "2026-12-05T21:17:33+00:00",
+  "last_attempt_utc": "2026-12-06T21:18:04+00:00",
   "last_full_success_utc": "2026-12-04T21:29:30+00:00",
   "series": {
     "bond": {
-      "last_successful_refresh_utc": "2026-12-05T21:17:33+00:00",
+      "last_successful_refresh_utc": "2026-12-06T21:18:04+00:00",
       "latest_observation_date": "2026-12-03",
       "count": 5477,
       "source_url": "https://www.bankofcanada.ca/rates/interest-rates/canadian-bonds/"
     },
     "fx": {
-      "last_successful_refresh_utc": "2026-12-05T21:17:33+00:00",
+      "last_successful_refresh_utc": "2026-12-06T21:18:04+00:00",
       "latest_observation_date": "2026-12-04",
       "count": 2476,
       "source_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
     },
     "gdp": {
-      "last_successful_refresh_utc": "2026-12-05T21:17:33+00:00",
+      "last_successful_refresh_utc": "2026-12-06T21:18:04+00:00",
       "latest_observation_date": "2025-01-01",
       "count": 26,
       "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=CA"
     },
     "inflation": {
+      "count": 26,
       "last_successful_refresh_utc": "2026-12-05T21:17:33+00:00",
       "latest_observation_date": "2025-01-01",
-      "count": 26,
       "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CA"
     },
     "policy": {
-      "last_successful_refresh_utc": "2026-12-05T21:17:33+00:00",
+      "last_successful_refresh_utc": "2026-12-06T21:18:04+00:00",
       "latest_observation_date": "2026-12-03",
       "count": 4584,
       "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
     },
     "unemployment": {
-      "count": 26,
-      "last_successful_refresh_utc": "2026-12-04T21:29:30+00:00",
+      "last_successful_refresh_utc": "2026-12-06T21:18:04+00:00",
       "latest_observation_date": "2025-01-01",
+      "count": 26,
       "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CA"
     }
   },
