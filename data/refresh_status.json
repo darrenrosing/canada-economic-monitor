@@ -1,18 +1,21 @@
 {
-  "last_attempt_errors": [],
-  "last_attempt_utc": "2026-12-11T06:37:08+00:00",
+  "last_attempt_errors": [
+    "gdp: ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)",
+    "inflation: ReadTimeout: HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=35)"
+  ],
+  "last_attempt_utc": "2026-12-12T06:34:12+00:00",
   "last_full_success_utc": "2026-12-11T06:37:08+00:00",
   "series": {
     "bond": {
-      "count": 5481,
-      "last_successful_refresh_utc": "2026-12-11T06:37:08+00:00",
-      "latest_observation_date": "2026-12-09",
+      "count": 5482,
+      "last_successful_refresh_utc": "2026-12-12T06:34:12+00:00",
+      "latest_observation_date": "2026-12-10",
       "source_url": "https://www.bankofcanada.ca/rates/interest-rates/canadian-bonds/"
     },
     "fx": {
-      "count": 2480,
-      "last_successful_refresh_utc": "2026-12-11T06:37:08+00:00",
-      "latest_observation_date": "2026-12-10",
+      "count": 2481,
+      "last_successful_refresh_utc": "2026-12-12T06:34:12+00:00",
+      "latest_observation_date": "2026-12-11",
       "source_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
     },
     "gdp": {
@@ -28,17 +31,17 @@
       "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CA"
     },
     "policy": {
-      "count": 4588,
-      "last_successful_refresh_utc": "2026-12-11T06:37:08+00:00",
-      "latest_observation_date": "2026-12-09",
+      "count": 4589,
+      "last_successful_refresh_utc": "2026-12-12T06:34:12+00:00",
+      "latest_observation_date": "2026-12-10",
       "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
     },
     "unemployment": {
       "count": 26,
-      "last_successful_refresh_utc": "2026-12-11T06:37:08+00:00",
+      "last_successful_refresh_utc": "2026-12-12T06:34:12+00:00",
       "latest_observation_date": "2025-01-01",
       "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CA"
     }
   },
-  "success_count_last_attempt": 6
+  "success_count_last_attempt": 4
 }
